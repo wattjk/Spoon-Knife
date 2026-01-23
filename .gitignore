@@ -1,0 +1,9 @@
+# Secrets
+.env
+github.key
+
+# Packages
+node_modules
+
+# Outputs
+dist
